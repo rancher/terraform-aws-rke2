@@ -1,5 +1,13 @@
 # Changelog
 
+## [3.0.4](https://github.com/rancher/terraform-aws-rke2/compare/v3.0.3...v3.0.4) (2026-12-09)
+
+
+### Bug Fixes
+
+* bump aws-actions/configure-aws-credentials from 6.3.0 to 6.3.2 ([#306](https://github.com/rancher/terraform-aws-rke2/issues/306)) ([3eed882](https://github.com/rancher/terraform-aws-rke2/commit/3eed882a6f0be6e50fe7a27e42b1efbcad7f1c4f))
+* bump rancher-eio/read-vault-secrets from dfae8acd43a9e170fca5f90168da22f814fe4e9a to 4c8f4e741954651c502bb7739c46ae1bad26b44d ([#302](https://github.com/rancher/terraform-aws-rke2/issues/302)) ([0b42864](https://github.com/rancher/terraform-aws-rke2/commit/0b42864e601bb2288233cdc8da221119aa907a7a))
+
 ## [3.0.3](https://github.com/rancher/terraform-aws-rke2/compare/v3.0.2...v3.0.3) (2026-09-20)
 
 
